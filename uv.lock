@@ -231,7 +231,7 @@ requires-dist = [
     { name = "requests", specifier = ">=2.32.5" },
     { name = "ruff", specifier = ">=0.17.6" },
     { name = "uvicorn", specifier = ">=0.54.0" },
-    { name = "yt-dlp", specifier = ">=2026.10.26" },
+    { name = "yt-dlp", specifier = ">=2026.12.6" },
 ]
 
 [package.metadata.requires-dev]
@@ -994,9 +994,9 @@ wheels = [
 
 [[package]]
 name = "yt-dlp"
-version = "2026.10.26"
+version = "2026.12.6"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/83/31/4be3987022a6244550ab6a3afe45ad10ac10b5e5ab8874bd8eecc7f8b937/yt_dlp-2026.10.26.tar.gz", hash = "sha256:abe5c6b94c3b2f0560500add1c42e0a97641752743a5b65588ac2007a6e23eb6", size = 3048880, upload-time = "2026-10-26T22:25:26.931Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/14/5d/f6f733e90d147668e330c5570315b1bea85182ee8dd879aa6e93588459d5/yt_dlp-2026.12.6.tar.gz", hash = "sha256:3001cfa50c0f272c708a4c4b309fbfd0548334ae85b09d5488e338d878c62a75", size = 3061476, upload-time = "2026-12-06T01:09:19.517Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7f/3d/16ea7d5638cf585991f2c5705e8083688dde633d32d0871f2404e0f4d827/yt_dlp-2026.10.26-py3-none-any.whl", hash = "sha256:a05c5b5d8562f7e8a62f5334348b406af4930d56d3a65f8021d14af0e22339ae", size = 3186201, upload-time = "2026-10-26T22:25:24.877Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/76/fe095c284a3f5e2e58d13e3df86a9b0469685e1807472d23a3e8891b7ded/yt_dlp-2026.12.6-py3-none-any.whl", hash = "sha256:68889fa4cd4a5fc89487cd0c53bb7e33ec1ec8213df249604a6a6bb7adde1992", size = 3194206, upload-time = "2026-12-06T01:09:17.258Z" },
 ]
